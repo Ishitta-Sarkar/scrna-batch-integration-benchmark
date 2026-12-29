@@ -1,0 +1,13 @@
+method,label,mean_ood_auroc,min_ood_auroc,max_ood_auroc,mean_fpr_at_80_tpr
+knn_pca,kNN dist (PCA),0.931409,0.835694,0.997730,0.116135
+logreg_pca,1 - max P (LogReg PCA),0.837141,0.394541,0.974811,0.251876
+knn_ols,kNN dist (OLS),0.924090,0.828890,0.997754,0.129081
+logreg_ols,1 - max P (LogReg OLS),0.894188,0.761585,0.961609,0.168119
+knn_combat,kNN dist (ComBat),0.882335,0.738332,0.997155,0.165956
+logreg_combat,1 - max P (LogReg ComBat),0.925330,0.816612,0.975262,0.116809
+knn_mnn,kNN dist (MNN-style),0.878191,0.721195,0.992220,0.183694
+logreg_mnn,1 - max P (LogReg MNN-style),0.904155,0.877300,0.935718,0.150848
+knn_harmony,kNN dist (Harmony),0.848837,0.705680,0.976109,0.211709
+logreg_harmony,1 - max P (LogReg Harmony),0.786779,0.568864,0.943979,0.356247
+logreg_hvg,1 - max P (LogReg HVGs),0.972038,0.932108,0.986541,0.037946
+cosine_centroid,1 - max cos (Centroid HVGs),0.957955,0.892231,0.993964,0.049340

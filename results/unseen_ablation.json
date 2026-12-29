@@ -1,0 +1,169 @@
+{
+  "query_platforms": [
+    "Smart-Seq2",
+    "CEL-Seq2"
+  ],
+  "held_out_celltypes": [
+    "delta",
+    "gamma",
+    "ductal",
+    "activated_stellate"
+  ],
+  "n_ablations": 8,
+  "note": "The 8 ablation scenarios share the same underlying pancreas atlas and are not independent replicates.",
+  "overcorrection_summary": [
+    {
+      "method": "pca",
+      "label": "Unintegrated PCA",
+      "mean_ref_intrusion": 0.00851666524771741,
+      "max_ref_intrusion": 0.02666666666666667,
+      "mean_seen_ref_neighbor": 0.05254054787642549,
+      "mean_intrusion_to_seen_ratio": 0.1708611277748431,
+      "mean_intrusion_minus_seen": -0.04402388262870807,
+      "mean_unseen_cohesion": 0.9789278930398608,
+      "min_unseen_cohesion": 0.9648484848484848
+    },
+    {
+      "method": "ols",
+      "label": "Linear OLS",
+      "mean_ref_intrusion": 0.02092906356921317,
+      "max_ref_intrusion": 0.03927648578811369,
+      "mean_seen_ref_neighbor": 0.09322948688115436,
+      "mean_intrusion_to_seen_ratio": 0.2552777679064991,
+      "mean_intrusion_minus_seen": -0.07230042331194118,
+      "mean_unseen_cohesion": 0.9687941625536943,
+      "min_unseen_cohesion": 0.9517241379310345
+    },
+    {
+      "method": "combat",
+      "label": "ComBat",
+      "mean_ref_intrusion": 0.03512931652241253,
+      "max_ref_intrusion": 0.05301837270341207,
+      "mean_seen_ref_neighbor": 0.2370057983754972,
+      "mean_intrusion_to_seen_ratio": 0.16120013250746623,
+      "mean_intrusion_minus_seen": -0.20187648185308468,
+      "mean_unseen_cohesion": 0.9565213375472921,
+      "min_unseen_cohesion": 0.9338582677165355
+    },
+    {
+      "method": "mnn",
+      "label": "MNN-style (cosine PCA)",
+      "mean_ref_intrusion": 0.14760201408141793,
+      "max_ref_intrusion": 0.2606060606060606,
+      "mean_seen_ref_neighbor": 0.5673839268541173,
+      "mean_intrusion_to_seen_ratio": 0.25687760226002004,
+      "mean_intrusion_minus_seen": -0.4197819127726994,
+      "mean_unseen_cohesion": 0.8324706276764626,
+      "min_unseen_cohesion": 0.7357575757575757
+    },
+    {
+      "method": "harmony",
+      "label": "Harmony (harmonypy)",
+      "mean_ref_intrusion": 0.18995685261815623,
+      "max_ref_intrusion": 0.36727272727272725,
+      "mean_seen_ref_neighbor": 0.596695274851888,
+      "mean_intrusion_to_seen_ratio": 0.3175614106990945,
+      "mean_intrusion_minus_seen": -0.4067384222337318,
+      "mean_unseen_cohesion": 0.7992777237375197,
+      "min_unseen_cohesion": 0.6315151515151515
+    }
+  ],
+  "ood_summary": [
+    {
+      "method": "knn_pca",
+      "label": "kNN dist (PCA)",
+      "mean_ood_auroc": 0.9314087043657834,
+      "min_ood_auroc": 0.8356936668151965,
+      "max_ood_auroc": 0.9977301877259124,
+      "mean_fpr_at_80_tpr": 0.11613528068473968
+    },
+    {
+      "method": "logreg_pca",
+      "label": "1 - max P (LogReg PCA)",
+      "mean_ood_auroc": 0.8371412237736242,
+      "min_ood_auroc": 0.39454055834318147,
+      "max_ood_auroc": 0.9748105798105797,
+      "mean_fpr_at_80_tpr": 0.2518758044228049
+    },
+    {
+      "method": "knn_ols",
+      "label": "kNN dist (OLS)",
+      "mean_ood_auroc": 0.924089943884085,
+      "min_ood_auroc": 0.8288902821316615,
+      "max_ood_auroc": 0.9977535077150297,
+      "mean_fpr_at_80_tpr": 0.1290805556600219
+    },
+    {
+      "method": "logreg_ols",
+      "label": "1 - max P (LogReg OLS)",
+      "mean_ood_auroc": 0.8941875088195712,
+      "min_ood_auroc": 0.7615853456557026,
+      "max_ood_auroc": 0.9616091954022988,
+      "mean_fpr_at_80_tpr": 0.1681185429455132
+    },
+    {
+      "method": "knn_combat",
+      "label": "kNN dist (ComBat)",
+      "mean_ood_auroc": 0.8823351613211053,
+      "min_ood_auroc": 0.7383322884012539,
+      "max_ood_auroc": 0.9971549613276847,
+      "mean_fpr_at_80_tpr": 0.16595596253390765
+    },
+    {
+      "method": "logreg_combat",
+      "label": "1 - max P (LogReg ComBat)",
+      "mean_ood_auroc": 0.9253297275743546,
+      "min_ood_auroc": 0.8166116055812507,
+      "max_ood_auroc": 0.9752622413373717,
+      "mean_fpr_at_80_tpr": 0.11680894619732486
+    },
+    {
+      "method": "knn_mnn",
+      "label": "kNN dist (MNN-style)",
+      "mean_ood_auroc": 0.878191251032689,
+      "min_ood_auroc": 0.7211954022988506,
+      "max_ood_auroc": 0.9922196912174134,
+      "mean_fpr_at_80_tpr": 0.18369364060358379
+    },
+    {
+      "method": "logreg_mnn",
+      "label": "1 - max P (LogReg MNN-style)",
+      "mean_ood_auroc": 0.9041548664221517,
+      "min_ood_auroc": 0.8772998627061798,
+      "max_ood_auroc": 0.9357175398633257,
+      "mean_fpr_at_80_tpr": 0.150848381104669
+    },
+    {
+      "method": "knn_harmony",
+      "label": "kNN dist (Harmony)",
+      "mean_ood_auroc": 0.8488373642261522,
+      "min_ood_auroc": 0.7056802507836991,
+      "max_ood_auroc": 0.9761093455406279,
+      "mean_fpr_at_80_tpr": 0.21170882182821885
+    },
+    {
+      "method": "logreg_harmony",
+      "label": "1 - max P (LogReg Harmony)",
+      "mean_ood_auroc": 0.7867785106170466,
+      "min_ood_auroc": 0.5688635788407997,
+      "max_ood_auroc": 0.9439791013584117,
+      "mean_fpr_at_80_tpr": 0.35624701484234506
+    },
+    {
+      "method": "logreg_hvg",
+      "label": "1 - max P (LogReg HVGs)",
+      "mean_ood_auroc": 0.9720382648191775,
+      "min_ood_auroc": 0.9321077383497222,
+      "max_ood_auroc": 0.9865412748171369,
+      "mean_fpr_at_80_tpr": 0.037945741558896254
+    },
+    {
+      "method": "cosine_centroid",
+      "label": "1 - max cos (Centroid HVGs)",
+      "mean_ood_auroc": 0.9579545254974835,
+      "min_ood_auroc": 0.8922305569590733,
+      "max_ood_auroc": 0.9939639639639639,
+      "mean_fpr_at_80_tpr": 0.04934019710965376
+    }
+  ]
+}

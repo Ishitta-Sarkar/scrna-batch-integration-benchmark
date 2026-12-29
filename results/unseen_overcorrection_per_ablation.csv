@@ -1,0 +1,41 @@
+query_platform,held_out_celltype,n_unseen_query,n_seen_query,method,label,ref_intrusion_rate,seen_ref_neighbor_rate,intrusion_to_seen_ratio,intrusion_minus_seen,unseen_cohesion
+Smart-Seq2,delta,127,2267,pca,Unintegrated PCA,0.012073,0.058609,0.206001,-0.046536,0.971129
+Smart-Seq2,delta,127,2267,ols,Linear OLS,0.021522,0.102867,0.209224,-0.081345,0.960630
+Smart-Seq2,delta,127,2267,combat,ComBat,0.053018,0.288428,0.183818,-0.235410,0.933858
+Smart-Seq2,delta,127,2267,mnn,MNN-style (cosine PCA),0.165879,0.564123,0.294048,-0.398244,0.788451
+Smart-Seq2,delta,127,2267,harmony,Harmony (harmonypy),0.151706,0.578150,0.262399,-0.426444,0.813648
+Smart-Seq2,gamma,213,2181,pca,Unintegrated PCA,0.000000,0.063396,0.000000,-0.063396,0.986541
+Smart-Seq2,gamma,213,2181,ols,Linear OLS,0.001565,0.112364,0.013927,-0.110799,0.986854
+Smart-Seq2,gamma,213,2181,combat,ComBat,0.008764,0.299710,0.029241,-0.290946,0.980595
+Smart-Seq2,gamma,213,2181,mnn,MNN-style (cosine PCA),0.057590,0.592603,0.097181,-0.535013,0.923944
+Smart-Seq2,gamma,213,2181,harmony,Harmony (harmonypy),0.046635,0.590280,0.079006,-0.543644,0.943036
+Smart-Seq2,ductal,444,1950,pca,Unintegrated PCA,0.006306,0.057368,0.109928,-0.051061,0.991742
+Smart-Seq2,ductal,444,1950,ols,Linear OLS,0.026727,0.056308,0.474655,-0.029581,0.972222
+Smart-Seq2,ductal,444,1950,combat,ComBat,0.032583,0.137880,0.236311,-0.105298,0.966817
+Smart-Seq2,ductal,444,1950,mnn,MNN-style (cosine PCA),0.079429,0.551761,0.143956,-0.472331,0.910210
+Smart-Seq2,ductal,444,1950,harmony,Harmony (harmonypy),0.170270,0.553778,0.307470,-0.383508,0.828078
+Smart-Seq2,activated_stellate,55,2339,pca,Unintegrated PCA,0.026667,0.056377,0.473003,-0.029711,0.964848
+Smart-Seq2,activated_stellate,55,2339,ols,Linear OLS,0.031515,0.104603,0.301283,-0.073088,0.960000
+Smart-Seq2,activated_stellate,55,2339,combat,ComBat,0.049697,0.272481,0.182387,-0.222784,0.944242
+Smart-Seq2,activated_stellate,55,2339,mnn,MNN-style (cosine PCA),0.260606,0.572267,0.455392,-0.311661,0.735758
+Smart-Seq2,activated_stellate,55,2339,harmony,Harmony (harmonypy),0.367273,0.587716,0.624916,-0.220443,0.631515
+CEL-Seq2,delta,203,2082,pca,Unintegrated PCA,0.000985,0.051937,0.018969,-0.050952,0.965189
+CEL-Seq2,delta,203,2082,ols,Linear OLS,0.022989,0.104483,0.220022,-0.081494,0.951724
+CEL-Seq2,delta,203,2082,combat,ComBat,0.041051,0.260711,0.157458,-0.219660,0.940230
+CEL-Seq2,delta,203,2082,mnn,MNN-style (cosine PCA),0.213136,0.586199,0.363590,-0.373063,0.765189
+CEL-Seq2,delta,203,2082,harmony,Harmony (harmonypy),0.170443,0.613353,0.277888,-0.442909,0.808539
+CEL-Seq2,gamma,110,2175,pca,Unintegrated PCA,0.000000,0.048858,0.000000,-0.048858,0.996970
+CEL-Seq2,gamma,110,2175,ols,Linear OLS,0.012727,0.103571,0.122885,-0.090844,0.984848
+CEL-Seq2,gamma,110,2175,combat,ComBat,0.044242,0.266238,0.166177,-0.221995,0.953939
+CEL-Seq2,gamma,110,2175,mnn,MNN-style (cosine PCA),0.241212,0.588169,0.410107,-0.346956,0.740606
+CEL-Seq2,gamma,110,2175,harmony,Harmony (harmonypy),0.258788,0.621180,0.416607,-0.362392,0.733333
+CEL-Seq2,ductal,258,2027,pca,Unintegrated PCA,0.013953,0.035882,0.388869,-0.021929,0.976486
+CEL-Seq2,ductal,258,2027,ols,Linear OLS,0.039276,0.067456,0.582253,-0.028180,0.955556
+CEL-Seq2,ductal,258,2027,combat,ComBat,0.040568,0.142049,0.285595,-0.101481,0.953230
+CEL-Seq2,ductal,258,2027,mnn,MNN-style (cosine PCA),0.122222,0.584147,0.209232,-0.461925,0.851163
+CEL-Seq2,ductal,258,2027,harmony,Harmony (harmonypy),0.127132,0.594573,0.213820,-0.467441,0.867183
+CEL-Seq2,activated_stellate,90,2195,pca,Unintegrated PCA,0.008148,0.047897,0.170119,-0.039749,0.978519
+CEL-Seq2,activated_stellate,90,2195,ols,Linear OLS,0.011111,0.094184,0.117973,-0.083073,0.978519
+CEL-Seq2,activated_stellate,90,2195,combat,ComBat,0.011111,0.228550,0.048616,-0.217439,0.979259
+CEL-Seq2,activated_stellate,90,2195,mnn,MNN-style (cosine PCA),0.040741,0.499803,0.081514,-0.459062,0.944444
+CEL-Seq2,activated_stellate,90,2195,harmony,Harmony (harmonypy),0.227407,0.634533,0.358385,-0.407126,0.768889

@@ -1,0 +1,97 @@
+query_platform,held_out_celltype,n_unseen_query,method,label,ood_auroc,fpr_at_80_tpr
+Smart-Seq2,delta,127,knn_pca,kNN dist (PCA),0.852391,0.307455
+Smart-Seq2,delta,127,logreg_pca,1 - max P (LogReg PCA),0.836907,0.243935
+Smart-Seq2,delta,127,knn_ols,kNN dist (OLS),0.872248,0.227172
+Smart-Seq2,delta,127,logreg_ols,1 - max P (LogReg OLS),0.908537,0.138068
+Smart-Seq2,delta,127,knn_combat,kNN dist (ComBat),0.816991,0.281429
+Smart-Seq2,delta,127,logreg_combat,1 - max P (LogReg ComBat),0.942968,0.079841
+Smart-Seq2,delta,127,knn_mnn,kNN dist (MNN-style),0.800246,0.329951
+Smart-Seq2,delta,127,logreg_mnn,1 - max P (LogReg MNN-style),0.924111,0.112042
+Smart-Seq2,delta,127,knn_harmony,kNN dist (Harmony),0.770150,0.323335
+Smart-Seq2,delta,127,logreg_harmony,1 - max P (LogReg Harmony),0.918881,0.116895
+Smart-Seq2,delta,127,logreg_hvg,1 - max P (LogReg HVGs),0.982067,0.026467
+Smart-Seq2,delta,127,cosine_centroid,1 - max cos (Centroid HVGs),0.956920,0.030878
+Smart-Seq2,gamma,213,knn_pca,kNN dist (PCA),0.835694,0.294360
+Smart-Seq2,gamma,213,logreg_pca,1 - max P (LogReg PCA),0.394541,0.950940
+Smart-Seq2,gamma,213,knn_ols,kNN dist (OLS),0.850280,0.262265
+Smart-Seq2,gamma,213,logreg_ols,1 - max P (LogReg OLS),0.919157,0.131591
+Smart-Seq2,gamma,213,knn_combat,kNN dist (ComBat),0.811001,0.276479
+Smart-Seq2,gamma,213,logreg_combat,1 - max P (LogReg ComBat),0.975262,0.038514
+Smart-Seq2,gamma,213,knn_mnn,kNN dist (MNN-style),0.818561,0.319120
+Smart-Seq2,gamma,213,logreg_mnn,1 - max P (LogReg MNN-style),0.877700,0.180651
+Smart-Seq2,gamma,213,knn_harmony,kNN dist (Harmony),0.722505,0.392939
+Smart-Seq2,gamma,213,logreg_harmony,1 - max P (LogReg Harmony),0.868573,0.205410
+Smart-Seq2,gamma,213,logreg_hvg,1 - max P (LogReg HVGs),0.977955,0.036680
+Smart-Seq2,gamma,213,cosine_centroid,1 - max cos (Centroid HVGs),0.967963,0.038056
+Smart-Seq2,ductal,444,knn_pca,kNN dist (PCA),0.992756,0.007179
+Smart-Seq2,ductal,444,logreg_pca,1 - max P (LogReg PCA),0.974811,0.038974
+Smart-Seq2,ductal,444,knn_ols,kNN dist (OLS),0.984401,0.014359
+Smart-Seq2,ductal,444,logreg_ols,1 - max P (LogReg OLS),0.925547,0.108205
+Smart-Seq2,ductal,444,knn_combat,kNN dist (ComBat),0.938389,0.076410
+Smart-Seq2,ductal,444,logreg_combat,1 - max P (LogReg ComBat),0.962611,0.053333
+Smart-Seq2,ductal,444,knn_mnn,kNN dist (MNN-style),0.983622,0.024615
+Smart-Seq2,ductal,444,logreg_mnn,1 - max P (LogReg MNN-style),0.885865,0.182051
+Smart-Seq2,ductal,444,knn_harmony,kNN dist (Harmony),0.942017,0.097949
+Smart-Seq2,ductal,444,logreg_harmony,1 - max P (LogReg Harmony),0.716158,0.543077
+Smart-Seq2,ductal,444,logreg_hvg,1 - max P (LogReg HVGs),0.976030,0.026667
+Smart-Seq2,ductal,444,cosine_centroid,1 - max cos (Centroid HVGs),0.993964,0.006667
+Smart-Seq2,activated_stellate,55,knn_pca,kNN dist (PCA),0.997730,0.003848
+Smart-Seq2,activated_stellate,55,logreg_pca,1 - max P (LogReg PCA),0.781150,0.335186
+Smart-Seq2,activated_stellate,55,knn_ols,kNN dist (OLS),0.997754,0.003848
+Smart-Seq2,activated_stellate,55,logreg_ols,1 - max P (LogReg OLS),0.824051,0.302693
+Smart-Seq2,activated_stellate,55,knn_combat,kNN dist (ComBat),0.997155,0.003420
+Smart-Seq2,activated_stellate,55,logreg_combat,1 - max P (LogReg ComBat),0.816612,0.245404
+Smart-Seq2,activated_stellate,55,knn_mnn,kNN dist (MNN-style),0.983046,0.018811
+Smart-Seq2,activated_stellate,55,logreg_mnn,1 - max P (LogReg MNN-style),0.883913,0.154767
+Smart-Seq2,activated_stellate,55,knn_harmony,kNN dist (Harmony),0.963224,0.055152
+Smart-Seq2,activated_stellate,55,logreg_harmony,1 - max P (LogReg Harmony),0.592351,0.740060
+Smart-Seq2,activated_stellate,55,logreg_hvg,1 - max P (LogReg HVGs),0.932108,0.095340
+Smart-Seq2,activated_stellate,55,cosine_centroid,1 - max cos (Centroid HVGs),0.892231,0.138521
+CEL-Seq2,delta,203,knn_pca,kNN dist (PCA),0.914023,0.123439
+CEL-Seq2,delta,203,logreg_pca,1 - max P (LogReg PCA),0.919332,0.132565
+CEL-Seq2,delta,203,knn_ols,kNN dist (OLS),0.874171,0.225264
+CEL-Seq2,delta,203,logreg_ols,1 - max P (LogReg OLS),0.761585,0.390970
+CEL-Seq2,delta,203,knn_combat,kNN dist (ComBat),0.796437,0.306916
+CEL-Seq2,delta,203,logreg_combat,1 - max P (LogReg ComBat),0.918109,0.154179
+CEL-Seq2,delta,203,knn_mnn,kNN dist (MNN-style),0.746140,0.356868
+CEL-Seq2,delta,203,logreg_mnn,1 - max P (LogReg MNN-style),0.917527,0.149856
+CEL-Seq2,delta,203,knn_harmony,kNN dist (Harmony),0.753706,0.333333
+CEL-Seq2,delta,203,logreg_harmony,1 - max P (LogReg Harmony),0.861132,0.235351
+CEL-Seq2,delta,203,logreg_hvg,1 - max P (LogReg HVGs),0.986350,0.018252
+CEL-Seq2,delta,203,cosine_centroid,1 - max cos (Centroid HVGs),0.968664,0.021614
+CEL-Seq2,gamma,110,knn_pca,kNN dist (PCA),0.870345,0.181149
+CEL-Seq2,gamma,110,logreg_pca,1 - max P (LogReg PCA),0.902278,0.177011
+CEL-Seq2,gamma,110,knn_ols,kNN dist (OLS),0.828890,0.284138
+CEL-Seq2,gamma,110,logreg_ols,1 - max P (LogReg OLS),0.961609,0.066667
+CEL-Seq2,gamma,110,knn_combat,kNN dist (ComBat),0.738332,0.331494
+CEL-Seq2,gamma,110,logreg_combat,1 - max P (LogReg ComBat),0.938211,0.117701
+CEL-Seq2,gamma,110,knn_mnn,kNN dist (MNN-style),0.721195,0.382989
+CEL-Seq2,gamma,110,logreg_mnn,1 - max P (LogReg MNN-style),0.931106,0.121839
+CEL-Seq2,gamma,110,knn_harmony,kNN dist (Harmony),0.705680,0.397241
+CEL-Seq2,gamma,110,logreg_harmony,1 - max P (LogReg Harmony),0.943979,0.104368
+CEL-Seq2,gamma,110,logreg_hvg,1 - max P (LogReg HVGs),0.986541,0.022989
+CEL-Seq2,gamma,110,cosine_centroid,1 - max cos (Centroid HVGs),0.978165,0.019770
+CEL-Seq2,ductal,258,knn_pca,kNN dist (PCA),0.990640,0.009373
+CEL-Seq2,ductal,258,logreg_pca,1 - max P (LogReg PCA),0.959097,0.032067
+CEL-Seq2,ductal,258,knn_ols,kNN dist (OLS),0.987275,0.013320
+CEL-Seq2,ductal,258,logreg_ols,1 - max P (LogReg OLS),0.925988,0.100148
+CEL-Seq2,ductal,258,knn_combat,kNN dist (ComBat),0.964309,0.047854
+CEL-Seq2,ductal,258,logreg_combat,1 - max P (LogReg ComBat),0.903458,0.142082
+CEL-Seq2,ductal,258,knn_mnn,kNN dist (MNN-style),0.980500,0.027627
+CEL-Seq2,ductal,258,logreg_mnn,1 - max P (LogReg MNN-style),0.877300,0.183029
+CEL-Seq2,ductal,258,knn_harmony,kNN dist (Harmony),0.976109,0.034040
+CEL-Seq2,ductal,258,logreg_harmony,1 - max P (LogReg Harmony),0.824291,0.286137
+CEL-Seq2,ductal,258,logreg_hvg,1 - max P (LogReg HVGs),0.979628,0.026147
+CEL-Seq2,ductal,258,cosine_centroid,1 - max cos (Centroid HVGs),0.993535,0.003453
+CEL-Seq2,activated_stellate,90,knn_pca,kNN dist (PCA),0.997692,0.002278
+CEL-Seq2,activated_stellate,90,logreg_pca,1 - max P (LogReg PCA),0.929015,0.104328
+CEL-Seq2,activated_stellate,90,knn_ols,kNN dist (OLS),0.997702,0.002278
+CEL-Seq2,activated_stellate,90,logreg_ols,1 - max P (LogReg OLS),0.927026,0.106606
+CEL-Seq2,activated_stellate,90,knn_combat,kNN dist (ComBat),0.996067,0.003645
+CEL-Seq2,activated_stellate,90,logreg_combat,1 - max P (LogReg ComBat),0.945406,0.103417
+CEL-Seq2,activated_stellate,90,knn_mnn,kNN dist (MNN-style),0.992220,0.009567
+CEL-Seq2,activated_stellate,90,logreg_mnn,1 - max P (LogReg MNN-style),0.935718,0.122551
+CEL-Seq2,activated_stellate,90,knn_harmony,kNN dist (Harmony),0.957307,0.059681
+CEL-Seq2,activated_stellate,90,logreg_harmony,1 - max P (LogReg Harmony),0.568864,0.618679
+CEL-Seq2,activated_stellate,90,logreg_hvg,1 - max P (LogReg HVGs),0.955626,0.051025
+CEL-Seq2,activated_stellate,90,cosine_centroid,1 - max cos (Centroid HVGs),0.912194,0.135763

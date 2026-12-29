@@ -1,0 +1,15 @@
+celltype,n_cells,n_batches_present,n_platforms_present,is_rare
+alpha,5493,9,6,False
+beta,4169,9,6,False
+ductal,2142,8,5,False
+acinar,1669,8,5,False
+delta,1055,9,6,False
+gamma,699,9,6,False
+activated_stellate,464,8,5,False
+endothelial,313,8,5,False
+quiescent_stellate,193,8,5,False
+macrophage,79,8,5,True
+mast,42,8,5,True
+epsilon,32,8,5,True
+schwann,25,8,5,True
+t_cell,7,4,1,True

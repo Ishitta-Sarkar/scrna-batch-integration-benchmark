@@ -1,0 +1,45 @@
+{
+  "dataset": "scIB human pancreas multi-technology benchmark (Luecken et al., Nature Methods 2022)",
+  "figshare_doi": "10.6084/m9.figshare.12420968.v8",
+  "download_url": "https://ndownloader.figshare.com/files/24539828",
+  "primary_accessions": [
+    "GSE84133",
+    "GSE85241",
+    "E-MTAB-5061",
+    "GSE83139",
+    "GSE81608",
+    "GSE81076"
+  ],
+  "n_cells": 16382,
+  "n_genes": 19093,
+  "n_hvgs": 2000,
+  "n_batches": 9,
+  "n_platforms": 6,
+  "n_celltypes": 14,
+  "rare_celltypes_lt100": [
+    "epsilon",
+    "macrophage",
+    "mast",
+    "schwann",
+    "t_cell"
+  ],
+  "batches": [
+    "celseq",
+    "celseq2",
+    "fluidigmc1",
+    "inDrop1",
+    "inDrop2",
+    "inDrop3",
+    "inDrop4",
+    "smarter",
+    "smartseq2"
+  ],
+  "platforms": [
+    "CEL-Seq",
+    "CEL-Seq2",
+    "Fluidigm C1",
+    "SMARTer",
+    "Smart-Seq2",
+    "inDrop"
+  ]
+}

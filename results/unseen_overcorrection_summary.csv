@@ -1,0 +1,6 @@
+method,label,mean_ref_intrusion,max_ref_intrusion,mean_seen_ref_neighbor,mean_intrusion_to_seen_ratio,mean_intrusion_minus_seen,mean_unseen_cohesion,min_unseen_cohesion
+pca,Unintegrated PCA,0.008517,0.026667,0.052541,0.170861,-0.044024,0.978928,0.964848
+ols,Linear OLS,0.020929,0.039276,0.093229,0.255278,-0.072300,0.968794,0.951724
+combat,ComBat,0.035129,0.053018,0.237006,0.161200,-0.201876,0.956521,0.933858
+mnn,MNN-style (cosine PCA),0.147602,0.260606,0.567384,0.256878,-0.419782,0.832471,0.735758
+harmony,Harmony (harmonypy),0.189957,0.367273,0.596695,0.317561,-0.406738,0.799278,0.631515
