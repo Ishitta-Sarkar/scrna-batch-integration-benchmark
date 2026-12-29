@@ -1,0 +1,829 @@
+held_out_platform,method,celltype,n_cells,f1
+CEL-Seq,knn_pca,acinar,228,0.928889
+CEL-Seq,knn_pca,activated_stellate,19,0.950000
+CEL-Seq,knn_pca,alpha,191,0.956072
+CEL-Seq,knn_pca,beta,161,0.987500
+CEL-Seq,knn_pca,delta,50,0.989899
+CEL-Seq,knn_pca,ductal,327,0.934551
+CEL-Seq,knn_pca,endothelial,5,1.000000
+CEL-Seq,knn_pca,epsilon,1,1.000000
+CEL-Seq,knn_pca,gamma,18,1.000000
+CEL-Seq,knn_pca,macrophage,1,1.000000
+CEL-Seq,knn_pca,mast,1,0.000000
+CEL-Seq,knn_pca,quiescent_stellate,1,1.000000
+CEL-Seq,knn_pca,schwann,1,1.000000
+CEL-Seq,knn_ols,acinar,228,0.948081
+CEL-Seq,knn_ols,activated_stellate,19,0.950000
+CEL-Seq,knn_ols,alpha,191,0.901205
+CEL-Seq,knn_ols,beta,161,0.990654
+CEL-Seq,knn_ols,delta,50,1.000000
+CEL-Seq,knn_ols,ductal,327,0.944708
+CEL-Seq,knn_ols,endothelial,5,1.000000
+CEL-Seq,knn_ols,epsilon,1,0.000000
+CEL-Seq,knn_ols,gamma,18,0.972973
+CEL-Seq,knn_ols,macrophage,1,1.000000
+CEL-Seq,knn_ols,mast,1,1.000000
+CEL-Seq,knn_ols,quiescent_stellate,1,1.000000
+CEL-Seq,knn_ols,schwann,1,1.000000
+CEL-Seq,knn_combat,acinar,228,0.969432
+CEL-Seq,knn_combat,activated_stellate,19,0.950000
+CEL-Seq,knn_combat,alpha,191,0.928040
+CEL-Seq,knn_combat,beta,161,0.969697
+CEL-Seq,knn_combat,delta,50,0.990099
+CEL-Seq,knn_combat,ductal,327,0.936995
+CEL-Seq,knn_combat,endothelial,5,1.000000
+CEL-Seq,knn_combat,epsilon,1,1.000000
+CEL-Seq,knn_combat,gamma,18,1.000000
+CEL-Seq,knn_combat,macrophage,1,0.666667
+CEL-Seq,knn_combat,mast,1,1.000000
+CEL-Seq,knn_combat,quiescent_stellate,1,1.000000
+CEL-Seq,knn_combat,schwann,1,1.000000
+CEL-Seq,knn_mnn,acinar,228,0.914550
+CEL-Seq,knn_mnn,activated_stellate,19,0.950000
+CEL-Seq,knn_mnn,alpha,191,0.966057
+CEL-Seq,knn_mnn,beta,161,0.975460
+CEL-Seq,knn_mnn,delta,50,1.000000
+CEL-Seq,knn_mnn,ductal,327,0.926537
+CEL-Seq,knn_mnn,endothelial,5,1.000000
+CEL-Seq,knn_mnn,epsilon,1,0.000000
+CEL-Seq,knn_mnn,gamma,18,0.972973
+CEL-Seq,knn_mnn,macrophage,1,0.400000
+CEL-Seq,knn_mnn,mast,1,1.000000
+CEL-Seq,knn_mnn,quiescent_stellate,1,1.000000
+CEL-Seq,knn_mnn,schwann,1,1.000000
+CEL-Seq,knn_harmony,acinar,228,0.974138
+CEL-Seq,knn_harmony,activated_stellate,19,0.950000
+CEL-Seq,knn_harmony,alpha,191,0.946565
+CEL-Seq,knn_harmony,beta,161,0.984520
+CEL-Seq,knn_harmony,delta,50,0.990099
+CEL-Seq,knn_harmony,ductal,327,0.947368
+CEL-Seq,knn_harmony,endothelial,5,1.000000
+CEL-Seq,knn_harmony,epsilon,1,1.000000
+CEL-Seq,knn_harmony,gamma,18,0.972973
+CEL-Seq,knn_harmony,macrophage,1,0.500000
+CEL-Seq,knn_harmony,mast,1,0.666667
+CEL-Seq,knn_harmony,quiescent_stellate,1,1.000000
+CEL-Seq,knn_harmony,schwann,1,1.000000
+CEL-Seq,logreg_pca,acinar,228,0.924829
+CEL-Seq,logreg_pca,activated_stellate,19,0.974359
+CEL-Seq,logreg_pca,alpha,191,0.981333
+CEL-Seq,logreg_pca,beta,161,0.981132
+CEL-Seq,logreg_pca,delta,50,1.000000
+CEL-Seq,logreg_pca,ductal,327,0.924925
+CEL-Seq,logreg_pca,endothelial,5,1.000000
+CEL-Seq,logreg_pca,epsilon,1,0.105263
+CEL-Seq,logreg_pca,gamma,18,0.971429
+CEL-Seq,logreg_pca,macrophage,1,0.000000
+CEL-Seq,logreg_pca,mast,1,0.000000
+CEL-Seq,logreg_pca,quiescent_stellate,1,1.000000
+CEL-Seq,logreg_pca,schwann,1,0.666667
+CEL-Seq,logreg_ols,acinar,228,0.955357
+CEL-Seq,logreg_ols,activated_stellate,19,1.000000
+CEL-Seq,logreg_ols,alpha,191,0.969388
+CEL-Seq,logreg_ols,beta,161,0.960486
+CEL-Seq,logreg_ols,delta,50,0.970874
+CEL-Seq,logreg_ols,ductal,327,0.950000
+CEL-Seq,logreg_ols,endothelial,5,1.000000
+CEL-Seq,logreg_ols,epsilon,1,0.333333
+CEL-Seq,logreg_ols,gamma,18,1.000000
+CEL-Seq,logreg_ols,macrophage,1,0.000000
+CEL-Seq,logreg_ols,mast,1,0.000000
+CEL-Seq,logreg_ols,quiescent_stellate,1,1.000000
+CEL-Seq,logreg_ols,schwann,1,1.000000
+CEL-Seq,logreg_combat,acinar,228,0.891258
+CEL-Seq,logreg_combat,activated_stellate,19,0.950000
+CEL-Seq,logreg_combat,alpha,191,0.945000
+CEL-Seq,logreg_combat,beta,161,0.952096
+CEL-Seq,logreg_combat,delta,50,0.909091
+CEL-Seq,logreg_combat,ductal,327,0.882550
+CEL-Seq,logreg_combat,endothelial,5,1.000000
+CEL-Seq,logreg_combat,epsilon,1,0.500000
+CEL-Seq,logreg_combat,gamma,18,0.972973
+CEL-Seq,logreg_combat,macrophage,1,1.000000
+CEL-Seq,logreg_combat,mast,1,1.000000
+CEL-Seq,logreg_combat,quiescent_stellate,1,1.000000
+CEL-Seq,logreg_combat,schwann,1,1.000000
+CEL-Seq,logreg_mnn,acinar,228,0.859903
+CEL-Seq,logreg_mnn,activated_stellate,19,0.974359
+CEL-Seq,logreg_mnn,alpha,191,0.968750
+CEL-Seq,logreg_mnn,beta,161,0.984615
+CEL-Seq,logreg_mnn,delta,50,0.960784
+CEL-Seq,logreg_mnn,ductal,327,0.892128
+CEL-Seq,logreg_mnn,endothelial,5,1.000000
+CEL-Seq,logreg_mnn,epsilon,1,1.000000
+CEL-Seq,logreg_mnn,gamma,18,1.000000
+CEL-Seq,logreg_mnn,macrophage,1,0.666667
+CEL-Seq,logreg_mnn,mast,1,0.000000
+CEL-Seq,logreg_mnn,quiescent_stellate,1,1.000000
+CEL-Seq,logreg_mnn,schwann,1,1.000000
+CEL-Seq,logreg_harmony,acinar,228,0.924779
+CEL-Seq,logreg_harmony,activated_stellate,19,0.974359
+CEL-Seq,logreg_harmony,alpha,191,0.976378
+CEL-Seq,logreg_harmony,beta,161,0.993789
+CEL-Seq,logreg_harmony,delta,50,0.980392
+CEL-Seq,logreg_harmony,ductal,327,0.925697
+CEL-Seq,logreg_harmony,endothelial,5,1.000000
+CEL-Seq,logreg_harmony,epsilon,1,0.500000
+CEL-Seq,logreg_harmony,gamma,18,1.000000
+CEL-Seq,logreg_harmony,macrophage,1,1.000000
+CEL-Seq,logreg_harmony,mast,1,0.500000
+CEL-Seq,logreg_harmony,quiescent_stellate,1,1.000000
+CEL-Seq,logreg_harmony,schwann,1,1.000000
+CEL-Seq,logreg_hvg,acinar,228,0.962637
+CEL-Seq,logreg_hvg,activated_stellate,19,0.974359
+CEL-Seq,logreg_hvg,alpha,191,0.986877
+CEL-Seq,logreg_hvg,beta,161,0.993789
+CEL-Seq,logreg_hvg,delta,50,0.933333
+CEL-Seq,logreg_hvg,ductal,327,0.952087
+CEL-Seq,logreg_hvg,endothelial,5,1.000000
+CEL-Seq,logreg_hvg,epsilon,1,0.666667
+CEL-Seq,logreg_hvg,gamma,18,1.000000
+CEL-Seq,logreg_hvg,macrophage,1,0.400000
+CEL-Seq,logreg_hvg,mast,1,0.000000
+CEL-Seq,logreg_hvg,quiescent_stellate,1,1.000000
+CEL-Seq,logreg_hvg,schwann,1,1.000000
+CEL-Seq,cosine_centroid,acinar,228,0.925373
+CEL-Seq,cosine_centroid,activated_stellate,19,0.950000
+CEL-Seq,cosine_centroid,alpha,191,0.976000
+CEL-Seq,cosine_centroid,beta,161,0.987500
+CEL-Seq,cosine_centroid,delta,50,0.990099
+CEL-Seq,cosine_centroid,ductal,327,0.946071
+CEL-Seq,cosine_centroid,endothelial,5,1.000000
+CEL-Seq,cosine_centroid,epsilon,1,1.000000
+CEL-Seq,cosine_centroid,gamma,18,1.000000
+CEL-Seq,cosine_centroid,macrophage,1,0.000000
+CEL-Seq,cosine_centroid,mast,1,0.000000
+CEL-Seq,cosine_centroid,quiescent_stellate,1,1.000000
+CEL-Seq,cosine_centroid,schwann,1,1.000000
+CEL-Seq2,knn_pca,acinar,274,0.987250
+CEL-Seq2,knn_pca,activated_stellate,90,0.947368
+CEL-Seq2,knn_pca,alpha,843,0.989260
+CEL-Seq2,knn_pca,beta,445,0.981090
+CEL-Seq2,knn_pca,delta,203,0.967742
+CEL-Seq2,knn_pca,ductal,258,0.992248
+CEL-Seq2,knn_pca,endothelial,21,1.000000
+CEL-Seq2,knn_pca,epsilon,4,0.000000
+CEL-Seq2,knn_pca,gamma,110,0.995475
+CEL-Seq2,knn_pca,macrophage,15,0.967742
+CEL-Seq2,knn_pca,mast,6,1.000000
+CEL-Seq2,knn_pca,quiescent_stellate,12,0.736842
+CEL-Seq2,knn_pca,schwann,4,1.000000
+CEL-Seq2,knn_ols,acinar,274,0.992701
+CEL-Seq2,knn_ols,activated_stellate,90,0.952381
+CEL-Seq2,knn_ols,alpha,843,0.989826
+CEL-Seq2,knn_ols,beta,445,0.973568
+CEL-Seq2,knn_ols,delta,203,0.964824
+CEL-Seq2,knn_ols,ductal,258,0.994175
+CEL-Seq2,knn_ols,endothelial,21,1.000000
+CEL-Seq2,knn_ols,epsilon,4,0.857143
+CEL-Seq2,knn_ols,gamma,110,0.995475
+CEL-Seq2,knn_ols,macrophage,15,0.967742
+CEL-Seq2,knn_ols,mast,6,1.000000
+CEL-Seq2,knn_ols,quiescent_stellate,12,0.800000
+CEL-Seq2,knn_ols,schwann,4,1.000000
+CEL-Seq2,knn_combat,acinar,274,0.966418
+CEL-Seq2,knn_combat,activated_stellate,90,0.952381
+CEL-Seq2,knn_combat,alpha,843,0.988010
+CEL-Seq2,knn_combat,beta,445,0.970362
+CEL-Seq2,knn_combat,delta,203,0.967254
+CEL-Seq2,knn_combat,ductal,258,0.971645
+CEL-Seq2,knn_combat,endothelial,21,1.000000
+CEL-Seq2,knn_combat,epsilon,4,0.857143
+CEL-Seq2,knn_combat,gamma,110,1.000000
+CEL-Seq2,knn_combat,macrophage,15,0.967742
+CEL-Seq2,knn_combat,mast,6,1.000000
+CEL-Seq2,knn_combat,quiescent_stellate,12,0.800000
+CEL-Seq2,knn_combat,schwann,4,1.000000
+CEL-Seq2,knn_mnn,acinar,274,0.915851
+CEL-Seq2,knn_mnn,activated_stellate,90,0.957447
+CEL-Seq2,knn_mnn,alpha,843,0.987448
+CEL-Seq2,knn_mnn,beta,445,0.974586
+CEL-Seq2,knn_mnn,delta,203,0.959799
+CEL-Seq2,knn_mnn,ductal,258,0.926126
+CEL-Seq2,knn_mnn,endothelial,21,1.000000
+CEL-Seq2,knn_mnn,epsilon,4,0.857143
+CEL-Seq2,knn_mnn,gamma,110,0.990909
+CEL-Seq2,knn_mnn,macrophage,15,1.000000
+CEL-Seq2,knn_mnn,mast,6,1.000000
+CEL-Seq2,knn_mnn,quiescent_stellate,12,0.857143
+CEL-Seq2,knn_mnn,schwann,4,1.000000
+CEL-Seq2,knn_harmony,acinar,274,0.994536
+CEL-Seq2,knn_harmony,activated_stellate,90,0.956989
+CEL-Seq2,knn_harmony,alpha,843,0.990442
+CEL-Seq2,knn_harmony,beta,445,0.975610
+CEL-Seq2,knn_harmony,delta,203,0.962594
+CEL-Seq2,knn_harmony,ductal,258,0.992248
+CEL-Seq2,knn_harmony,endothelial,21,1.000000
+CEL-Seq2,knn_harmony,epsilon,4,0.857143
+CEL-Seq2,knn_harmony,gamma,110,0.995475
+CEL-Seq2,knn_harmony,macrophage,15,0.933333
+CEL-Seq2,knn_harmony,mast,6,0.909091
+CEL-Seq2,knn_harmony,quiescent_stellate,12,0.909091
+CEL-Seq2,knn_harmony,schwann,4,0.888889
+CEL-Seq2,logreg_pca,acinar,274,0.961039
+CEL-Seq2,logreg_pca,activated_stellate,90,0.972678
+CEL-Seq2,logreg_pca,alpha,843,0.987581
+CEL-Seq2,logreg_pca,beta,445,0.985475
+CEL-Seq2,logreg_pca,delta,203,0.972973
+CEL-Seq2,logreg_pca,ductal,258,0.966862
+CEL-Seq2,logreg_pca,endothelial,21,1.000000
+CEL-Seq2,logreg_pca,epsilon,4,0.857143
+CEL-Seq2,logreg_pca,gamma,110,0.986547
+CEL-Seq2,logreg_pca,macrophage,15,0.967742
+CEL-Seq2,logreg_pca,mast,6,1.000000
+CEL-Seq2,logreg_pca,quiescent_stellate,12,0.736842
+CEL-Seq2,logreg_pca,schwann,4,1.000000
+CEL-Seq2,logreg_ols,acinar,274,0.979817
+CEL-Seq2,logreg_ols,activated_stellate,90,0.972678
+CEL-Seq2,logreg_ols,alpha,843,0.992267
+CEL-Seq2,logreg_ols,beta,445,0.982183
+CEL-Seq2,logreg_ols,delta,203,0.967901
+CEL-Seq2,logreg_ols,ductal,258,0.984556
+CEL-Seq2,logreg_ols,endothelial,21,1.000000
+CEL-Seq2,logreg_ols,epsilon,4,0.857143
+CEL-Seq2,logreg_ols,gamma,110,0.995475
+CEL-Seq2,logreg_ols,macrophage,15,1.000000
+CEL-Seq2,logreg_ols,mast,6,1.000000
+CEL-Seq2,logreg_ols,quiescent_stellate,12,0.736842
+CEL-Seq2,logreg_ols,schwann,4,0.888889
+CEL-Seq2,logreg_combat,acinar,274,0.950758
+CEL-Seq2,logreg_combat,activated_stellate,90,0.956522
+CEL-Seq2,logreg_combat,alpha,843,0.990476
+CEL-Seq2,logreg_combat,beta,445,0.980000
+CEL-Seq2,logreg_combat,delta,203,0.965174
+CEL-Seq2,logreg_combat,ductal,258,0.955224
+CEL-Seq2,logreg_combat,endothelial,21,1.000000
+CEL-Seq2,logreg_combat,epsilon,4,0.857143
+CEL-Seq2,logreg_combat,gamma,110,0.995475
+CEL-Seq2,logreg_combat,macrophage,15,1.000000
+CEL-Seq2,logreg_combat,mast,6,0.909091
+CEL-Seq2,logreg_combat,quiescent_stellate,12,0.800000
+CEL-Seq2,logreg_combat,schwann,4,0.888889
+CEL-Seq2,logreg_mnn,acinar,274,0.917647
+CEL-Seq2,logreg_mnn,activated_stellate,90,0.967742
+CEL-Seq2,logreg_mnn,alpha,843,0.991066
+CEL-Seq2,logreg_mnn,beta,445,0.980920
+CEL-Seq2,logreg_mnn,delta,203,0.965854
+CEL-Seq2,logreg_mnn,ductal,258,0.922801
+CEL-Seq2,logreg_mnn,endothelial,21,1.000000
+CEL-Seq2,logreg_mnn,epsilon,4,0.857143
+CEL-Seq2,logreg_mnn,gamma,110,0.986301
+CEL-Seq2,logreg_mnn,macrophage,15,0.965517
+CEL-Seq2,logreg_mnn,mast,6,1.000000
+CEL-Seq2,logreg_mnn,quiescent_stellate,12,0.800000
+CEL-Seq2,logreg_mnn,schwann,4,1.000000
+CEL-Seq2,logreg_harmony,acinar,274,0.962547
+CEL-Seq2,logreg_harmony,activated_stellate,90,0.961749
+CEL-Seq2,logreg_harmony,alpha,843,0.992267
+CEL-Seq2,logreg_harmony,beta,445,0.983240
+CEL-Seq2,logreg_harmony,delta,203,0.965517
+CEL-Seq2,logreg_harmony,ductal,258,0.967864
+CEL-Seq2,logreg_harmony,endothelial,21,1.000000
+CEL-Seq2,logreg_harmony,epsilon,4,0.857143
+CEL-Seq2,logreg_harmony,gamma,110,0.995475
+CEL-Seq2,logreg_harmony,macrophage,15,0.965517
+CEL-Seq2,logreg_harmony,mast,6,0.909091
+CEL-Seq2,logreg_harmony,quiescent_stellate,12,0.818182
+CEL-Seq2,logreg_harmony,schwann,4,0.888889
+CEL-Seq2,logreg_hvg,acinar,274,0.989130
+CEL-Seq2,logreg_hvg,activated_stellate,90,0.972973
+CEL-Seq2,logreg_hvg,alpha,843,0.992230
+CEL-Seq2,logreg_hvg,beta,445,0.978865
+CEL-Seq2,logreg_hvg,delta,203,0.962963
+CEL-Seq2,logreg_hvg,ductal,258,0.990253
+CEL-Seq2,logreg_hvg,endothelial,21,1.000000
+CEL-Seq2,logreg_hvg,epsilon,4,1.000000
+CEL-Seq2,logreg_hvg,gamma,110,0.990991
+CEL-Seq2,logreg_hvg,macrophage,15,1.000000
+CEL-Seq2,logreg_hvg,mast,6,1.000000
+CEL-Seq2,logreg_hvg,quiescent_stellate,12,0.857143
+CEL-Seq2,logreg_hvg,schwann,4,1.000000
+CEL-Seq2,cosine_centroid,acinar,274,0.920696
+CEL-Seq2,cosine_centroid,activated_stellate,90,0.937500
+CEL-Seq2,cosine_centroid,alpha,843,0.990453
+CEL-Seq2,cosine_centroid,beta,445,0.984305
+CEL-Seq2,cosine_centroid,delta,203,0.962963
+CEL-Seq2,cosine_centroid,ductal,258,0.927798
+CEL-Seq2,cosine_centroid,endothelial,21,1.000000
+CEL-Seq2,cosine_centroid,epsilon,4,0.857143
+CEL-Seq2,cosine_centroid,gamma,110,0.990909
+CEL-Seq2,cosine_centroid,macrophage,15,1.000000
+CEL-Seq2,cosine_centroid,mast,6,0.909091
+CEL-Seq2,cosine_centroid,quiescent_stellate,12,0.500000
+CEL-Seq2,cosine_centroid,schwann,4,1.000000
+Fluidigm C1,knn_pca,acinar,21,1.000000
+Fluidigm C1,knn_pca,activated_stellate,16,1.000000
+Fluidigm C1,knn_pca,alpha,239,0.987500
+Fluidigm C1,knn_pca,beta,258,0.982726
+Fluidigm C1,knn_pca,delta,25,0.863636
+Fluidigm C1,knn_pca,ductal,36,1.000000
+Fluidigm C1,knn_pca,endothelial,14,1.000000
+Fluidigm C1,knn_pca,epsilon,1,1.000000
+Fluidigm C1,knn_pca,gamma,18,1.000000
+Fluidigm C1,knn_pca,macrophage,1,1.000000
+Fluidigm C1,knn_pca,mast,3,0.800000
+Fluidigm C1,knn_pca,quiescent_stellate,1,1.000000
+Fluidigm C1,knn_pca,schwann,5,1.000000
+Fluidigm C1,knn_ols,acinar,21,0.975610
+Fluidigm C1,knn_ols,activated_stellate,16,1.000000
+Fluidigm C1,knn_ols,alpha,239,0.983471
+Fluidigm C1,knn_ols,beta,258,0.988372
+Fluidigm C1,knn_ols,delta,25,0.863636
+Fluidigm C1,knn_ols,ductal,36,0.960000
+Fluidigm C1,knn_ols,endothelial,14,1.000000
+Fluidigm C1,knn_ols,epsilon,1,0.000000
+Fluidigm C1,knn_ols,gamma,18,1.000000
+Fluidigm C1,knn_ols,macrophage,1,1.000000
+Fluidigm C1,knn_ols,mast,3,0.800000
+Fluidigm C1,knn_ols,quiescent_stellate,1,1.000000
+Fluidigm C1,knn_ols,schwann,5,1.000000
+Fluidigm C1,knn_combat,acinar,21,0.842105
+Fluidigm C1,knn_combat,activated_stellate,16,1.000000
+Fluidigm C1,knn_combat,alpha,239,0.987395
+Fluidigm C1,knn_combat,beta,258,0.986513
+Fluidigm C1,knn_combat,delta,25,0.888889
+Fluidigm C1,knn_combat,ductal,36,0.888889
+Fluidigm C1,knn_combat,endothelial,14,1.000000
+Fluidigm C1,knn_combat,epsilon,1,1.000000
+Fluidigm C1,knn_combat,gamma,18,1.000000
+Fluidigm C1,knn_combat,macrophage,1,1.000000
+Fluidigm C1,knn_combat,mast,3,0.800000
+Fluidigm C1,knn_combat,quiescent_stellate,1,1.000000
+Fluidigm C1,knn_combat,schwann,5,1.000000
+Fluidigm C1,knn_mnn,acinar,21,1.000000
+Fluidigm C1,knn_mnn,activated_stellate,16,0.914286
+Fluidigm C1,knn_mnn,alpha,239,0.976744
+Fluidigm C1,knn_mnn,beta,258,0.978723
+Fluidigm C1,knn_mnn,delta,25,0.888889
+Fluidigm C1,knn_mnn,ductal,36,0.900000
+Fluidigm C1,knn_mnn,endothelial,14,0.965517
+Fluidigm C1,knn_mnn,epsilon,1,1.000000
+Fluidigm C1,knn_mnn,gamma,18,0.972973
+Fluidigm C1,knn_mnn,macrophage,1,1.000000
+Fluidigm C1,knn_mnn,mast,3,0.800000
+Fluidigm C1,knn_mnn,quiescent_stellate,1,0.000000
+Fluidigm C1,knn_mnn,schwann,5,0.750000
+Fluidigm C1,knn_harmony,acinar,21,1.000000
+Fluidigm C1,knn_harmony,activated_stellate,16,1.000000
+Fluidigm C1,knn_harmony,alpha,239,0.906178
+Fluidigm C1,knn_harmony,beta,258,0.943320
+Fluidigm C1,knn_harmony,delta,25,0.333333
+Fluidigm C1,knn_harmony,ductal,36,0.925373
+Fluidigm C1,knn_harmony,endothelial,14,0.965517
+Fluidigm C1,knn_harmony,epsilon,1,0.000000
+Fluidigm C1,knn_harmony,gamma,18,0.800000
+Fluidigm C1,knn_harmony,macrophage,1,0.222222
+Fluidigm C1,knn_harmony,mast,3,0.000000
+Fluidigm C1,knn_harmony,quiescent_stellate,1,0.333333
+Fluidigm C1,knn_harmony,schwann,5,0.333333
+Fluidigm C1,logreg_pca,acinar,21,0.913043
+Fluidigm C1,logreg_pca,activated_stellate,16,0.896552
+Fluidigm C1,logreg_pca,alpha,239,0.798995
+Fluidigm C1,logreg_pca,beta,258,0.978641
+Fluidigm C1,logreg_pca,delta,25,0.375000
+Fluidigm C1,logreg_pca,ductal,36,0.382979
+Fluidigm C1,logreg_pca,endothelial,14,0.352941
+Fluidigm C1,logreg_pca,epsilon,1,0.000000
+Fluidigm C1,logreg_pca,gamma,18,1.000000
+Fluidigm C1,logreg_pca,macrophage,1,1.000000
+Fluidigm C1,logreg_pca,mast,3,0.000000
+Fluidigm C1,logreg_pca,quiescent_stellate,1,0.666667
+Fluidigm C1,logreg_pca,schwann,5,0.333333
+Fluidigm C1,logreg_ols,acinar,21,0.954545
+Fluidigm C1,logreg_ols,activated_stellate,16,1.000000
+Fluidigm C1,logreg_ols,alpha,239,0.979253
+Fluidigm C1,logreg_ols,beta,258,0.980695
+Fluidigm C1,logreg_ols,delta,25,0.869565
+Fluidigm C1,logreg_ols,ductal,36,0.935065
+Fluidigm C1,logreg_ols,endothelial,14,0.782609
+Fluidigm C1,logreg_ols,epsilon,1,1.000000
+Fluidigm C1,logreg_ols,gamma,18,1.000000
+Fluidigm C1,logreg_ols,macrophage,1,1.000000
+Fluidigm C1,logreg_ols,mast,3,0.000000
+Fluidigm C1,logreg_ols,quiescent_stellate,1,1.000000
+Fluidigm C1,logreg_ols,schwann,5,0.888889
+Fluidigm C1,logreg_combat,acinar,21,0.950000
+Fluidigm C1,logreg_combat,activated_stellate,16,1.000000
+Fluidigm C1,logreg_combat,alpha,239,0.977131
+Fluidigm C1,logreg_combat,beta,258,0.984496
+Fluidigm C1,logreg_combat,delta,25,0.844444
+Fluidigm C1,logreg_combat,ductal,36,0.878049
+Fluidigm C1,logreg_combat,endothelial,14,0.833333
+Fluidigm C1,logreg_combat,epsilon,1,1.000000
+Fluidigm C1,logreg_combat,gamma,18,1.000000
+Fluidigm C1,logreg_combat,macrophage,1,1.000000
+Fluidigm C1,logreg_combat,mast,3,0.500000
+Fluidigm C1,logreg_combat,quiescent_stellate,1,0.666667
+Fluidigm C1,logreg_combat,schwann,5,0.888889
+Fluidigm C1,logreg_mnn,acinar,21,0.950000
+Fluidigm C1,logreg_mnn,activated_stellate,16,0.914286
+Fluidigm C1,logreg_mnn,alpha,239,0.979079
+Fluidigm C1,logreg_mnn,beta,258,0.968627
+Fluidigm C1,logreg_mnn,delta,25,0.844444
+Fluidigm C1,logreg_mnn,ductal,36,0.818182
+Fluidigm C1,logreg_mnn,endothelial,14,1.000000
+Fluidigm C1,logreg_mnn,epsilon,1,1.000000
+Fluidigm C1,logreg_mnn,gamma,18,1.000000
+Fluidigm C1,logreg_mnn,macrophage,1,1.000000
+Fluidigm C1,logreg_mnn,mast,3,0.000000
+Fluidigm C1,logreg_mnn,quiescent_stellate,1,0.000000
+Fluidigm C1,logreg_mnn,schwann,5,0.750000
+Fluidigm C1,logreg_harmony,acinar,21,0.950000
+Fluidigm C1,logreg_harmony,activated_stellate,16,0.864865
+Fluidigm C1,logreg_harmony,alpha,239,0.911565
+Fluidigm C1,logreg_harmony,beta,258,0.978474
+Fluidigm C1,logreg_harmony,delta,25,0.818182
+Fluidigm C1,logreg_harmony,ductal,36,0.786517
+Fluidigm C1,logreg_harmony,endothelial,14,1.000000
+Fluidigm C1,logreg_harmony,epsilon,1,0.000000
+Fluidigm C1,logreg_harmony,gamma,18,0.800000
+Fluidigm C1,logreg_harmony,macrophage,1,0.333333
+Fluidigm C1,logreg_harmony,mast,3,0.000000
+Fluidigm C1,logreg_harmony,quiescent_stellate,1,1.000000
+Fluidigm C1,logreg_harmony,schwann,5,0.000000
+Fluidigm C1,logreg_hvg,acinar,21,1.000000
+Fluidigm C1,logreg_hvg,activated_stellate,16,0.967742
+Fluidigm C1,logreg_hvg,alpha,239,0.991632
+Fluidigm C1,logreg_hvg,beta,258,0.986564
+Fluidigm C1,logreg_hvg,delta,25,0.851064
+Fluidigm C1,logreg_hvg,ductal,36,0.972973
+Fluidigm C1,logreg_hvg,endothelial,14,0.962963
+Fluidigm C1,logreg_hvg,epsilon,1,1.000000
+Fluidigm C1,logreg_hvg,gamma,18,1.000000
+Fluidigm C1,logreg_hvg,macrophage,1,1.000000
+Fluidigm C1,logreg_hvg,mast,3,0.000000
+Fluidigm C1,logreg_hvg,quiescent_stellate,1,1.000000
+Fluidigm C1,logreg_hvg,schwann,5,1.000000
+Fluidigm C1,cosine_centroid,acinar,21,0.954545
+Fluidigm C1,cosine_centroid,activated_stellate,16,0.969697
+Fluidigm C1,cosine_centroid,alpha,239,0.981366
+Fluidigm C1,cosine_centroid,beta,258,0.982592
+Fluidigm C1,cosine_centroid,delta,25,0.851064
+Fluidigm C1,cosine_centroid,ductal,36,1.000000
+Fluidigm C1,cosine_centroid,endothelial,14,0.833333
+Fluidigm C1,cosine_centroid,epsilon,1,1.000000
+Fluidigm C1,cosine_centroid,gamma,18,0.972973
+Fluidigm C1,cosine_centroid,macrophage,1,1.000000
+Fluidigm C1,cosine_centroid,mast,3,0.500000
+Fluidigm C1,cosine_centroid,quiescent_stellate,1,0.000000
+Fluidigm C1,cosine_centroid,schwann,5,1.000000
+SMARTer,knn_pca,alpha,886,0.994363
+SMARTer,knn_pca,beta,472,0.994675
+SMARTer,knn_pca,delta,49,0.957447
+SMARTer,knn_pca,gamma,85,0.988095
+SMARTer,knn_ols,alpha,886,0.990335
+SMARTer,knn_ols,beta,472,0.985232
+SMARTer,knn_ols,delta,49,0.957447
+SMARTer,knn_ols,gamma,85,0.994152
+SMARTer,knn_combat,alpha,886,0.980460
+SMARTer,knn_combat,beta,472,0.983015
+SMARTer,knn_combat,delta,49,0.947368
+SMARTer,knn_combat,gamma,85,0.976471
+SMARTer,knn_mnn,alpha,886,0.993782
+SMARTer,knn_mnn,beta,472,0.991453
+SMARTer,knn_mnn,delta,49,0.948454
+SMARTer,knn_mnn,gamma,85,0.982456
+SMARTer,knn_harmony,alpha,886,0.994930
+SMARTer,knn_harmony,beta,472,0.993617
+SMARTer,knn_harmony,delta,49,0.968421
+SMARTer,knn_harmony,gamma,85,0.988095
+SMARTer,logreg_pca,alpha,886,0.997177
+SMARTer,logreg_pca,beta,472,0.993603
+SMARTer,logreg_pca,delta,49,0.948454
+SMARTer,logreg_pca,gamma,85,0.994152
+SMARTer,logreg_ols,alpha,886,0.989749
+SMARTer,logreg_ols,beta,472,0.995745
+SMARTer,logreg_ols,delta,49,0.958333
+SMARTer,logreg_ols,gamma,85,0.994152
+SMARTer,logreg_combat,alpha,886,0.982194
+SMARTer,logreg_combat,beta,472,0.986066
+SMARTer,logreg_combat,delta,49,0.969072
+SMARTer,logreg_combat,gamma,85,0.994083
+SMARTer,logreg_mnn,alpha,886,0.993782
+SMARTer,logreg_mnn,beta,472,0.992529
+SMARTer,logreg_mnn,delta,49,0.969697
+SMARTer,logreg_mnn,gamma,85,0.976744
+SMARTer,logreg_harmony,alpha,886,0.996061
+SMARTer,logreg_harmony,beta,472,0.994675
+SMARTer,logreg_harmony,delta,49,0.969072
+SMARTer,logreg_harmony,gamma,85,0.982036
+SMARTer,logreg_hvg,alpha,886,0.996052
+SMARTer,logreg_hvg,beta,472,0.994675
+SMARTer,logreg_hvg,delta,49,0.958333
+SMARTer,logreg_hvg,gamma,85,0.994083
+SMARTer,cosine_centroid,alpha,886,0.997745
+SMARTer,cosine_centroid,beta,472,0.992529
+SMARTer,cosine_centroid,delta,49,0.958333
+SMARTer,cosine_centroid,gamma,85,1.000000
+Smart-Seq2,knn_pca,acinar,188,0.932961
+Smart-Seq2,knn_pca,activated_stellate,55,0.982143
+Smart-Seq2,knn_pca,alpha,1008,0.993069
+Smart-Seq2,knn_pca,beta,308,0.985318
+Smart-Seq2,knn_pca,delta,127,0.980237
+Smart-Seq2,knn_pca,ductal,444,0.973568
+Smart-Seq2,knn_pca,endothelial,21,0.976744
+Smart-Seq2,knn_pca,epsilon,8,0.545455
+Smart-Seq2,knn_pca,gamma,213,0.988290
+Smart-Seq2,knn_pca,macrophage,7,1.000000
+Smart-Seq2,knn_pca,mast,7,0.923077
+Smart-Seq2,knn_pca,quiescent_stellate,6,0.909091
+Smart-Seq2,knn_pca,schwann,2,1.000000
+Smart-Seq2,knn_ols,acinar,188,0.932961
+Smart-Seq2,knn_ols,activated_stellate,55,0.982143
+Smart-Seq2,knn_ols,alpha,1008,0.992024
+Smart-Seq2,knn_ols,beta,308,0.974359
+Smart-Seq2,knn_ols,delta,127,0.988235
+Smart-Seq2,knn_ols,ductal,444,0.974642
+Smart-Seq2,knn_ols,endothelial,21,0.976744
+Smart-Seq2,knn_ols,epsilon,8,0.222222
+Smart-Seq2,knn_ols,gamma,213,0.983759
+Smart-Seq2,knn_ols,macrophage,7,1.000000
+Smart-Seq2,knn_ols,mast,7,0.923077
+Smart-Seq2,knn_ols,quiescent_stellate,6,0.909091
+Smart-Seq2,knn_ols,schwann,2,1.000000
+Smart-Seq2,knn_combat,acinar,188,0.948229
+Smart-Seq2,knn_combat,activated_stellate,55,0.982143
+Smart-Seq2,knn_combat,alpha,1008,0.990505
+Smart-Seq2,knn_combat,beta,308,0.974522
+Smart-Seq2,knn_combat,delta,127,0.988235
+Smart-Seq2,knn_combat,ductal,444,0.980000
+Smart-Seq2,knn_combat,endothelial,21,0.976744
+Smart-Seq2,knn_combat,epsilon,8,0.400000
+Smart-Seq2,knn_combat,gamma,213,0.983683
+Smart-Seq2,knn_combat,macrophage,7,1.000000
+Smart-Seq2,knn_combat,mast,7,0.923077
+Smart-Seq2,knn_combat,quiescent_stellate,6,0.909091
+Smart-Seq2,knn_combat,schwann,2,1.000000
+Smart-Seq2,knn_mnn,acinar,188,0.947075
+Smart-Seq2,knn_mnn,activated_stellate,55,0.972973
+Smart-Seq2,knn_mnn,alpha,1008,0.983831
+Smart-Seq2,knn_mnn,beta,308,0.965517
+Smart-Seq2,knn_mnn,delta,127,0.955466
+Smart-Seq2,knn_mnn,ductal,444,0.975664
+Smart-Seq2,knn_mnn,endothelial,21,0.976744
+Smart-Seq2,knn_mnn,epsilon,8,0.769231
+Smart-Seq2,knn_mnn,gamma,213,0.973747
+Smart-Seq2,knn_mnn,macrophage,7,0.923077
+Smart-Seq2,knn_mnn,mast,7,0.833333
+Smart-Seq2,knn_mnn,quiescent_stellate,6,0.833333
+Smart-Seq2,knn_mnn,schwann,2,1.000000
+Smart-Seq2,knn_harmony,acinar,188,0.984043
+Smart-Seq2,knn_harmony,activated_stellate,55,0.962963
+Smart-Seq2,knn_harmony,alpha,1008,0.988619
+Smart-Seq2,knn_harmony,beta,308,0.977124
+Smart-Seq2,knn_harmony,delta,127,0.988142
+Smart-Seq2,knn_harmony,ductal,444,0.994376
+Smart-Seq2,knn_harmony,endothelial,21,0.976744
+Smart-Seq2,knn_harmony,epsilon,8,0.615385
+Smart-Seq2,knn_harmony,gamma,213,0.985981
+Smart-Seq2,knn_harmony,macrophage,7,0.923077
+Smart-Seq2,knn_harmony,mast,7,0.833333
+Smart-Seq2,knn_harmony,quiescent_stellate,6,0.769231
+Smart-Seq2,knn_harmony,schwann,2,0.800000
+Smart-Seq2,logreg_pca,acinar,188,0.602230
+Smart-Seq2,logreg_pca,activated_stellate,55,0.982143
+Smart-Seq2,logreg_pca,alpha,1008,0.992563
+Smart-Seq2,logreg_pca,beta,308,0.977049
+Smart-Seq2,logreg_pca,delta,127,0.972332
+Smart-Seq2,logreg_pca,ductal,444,0.919540
+Smart-Seq2,logreg_pca,endothelial,21,0.976744
+Smart-Seq2,logreg_pca,epsilon,8,0.250000
+Smart-Seq2,logreg_pca,gamma,213,0.985981
+Smart-Seq2,logreg_pca,macrophage,7,1.000000
+Smart-Seq2,logreg_pca,mast,7,0.923077
+Smart-Seq2,logreg_pca,quiescent_stellate,6,0.909091
+Smart-Seq2,logreg_pca,schwann,2,1.000000
+Smart-Seq2,logreg_ols,acinar,188,0.880952
+Smart-Seq2,logreg_ols,activated_stellate,55,0.982143
+Smart-Seq2,logreg_ols,alpha,1008,0.994036
+Smart-Seq2,logreg_ols,beta,308,0.983819
+Smart-Seq2,logreg_ols,delta,127,0.980545
+Smart-Seq2,logreg_ols,ductal,444,0.957746
+Smart-Seq2,logreg_ols,endothelial,21,0.976744
+Smart-Seq2,logreg_ols,epsilon,8,0.631579
+Smart-Seq2,logreg_ols,gamma,213,0.995305
+Smart-Seq2,logreg_ols,macrophage,7,0.923077
+Smart-Seq2,logreg_ols,mast,7,0.923077
+Smart-Seq2,logreg_ols,quiescent_stellate,6,0.909091
+Smart-Seq2,logreg_ols,schwann,2,1.000000
+Smart-Seq2,logreg_combat,acinar,188,0.967568
+Smart-Seq2,logreg_combat,activated_stellate,55,0.972973
+Smart-Seq2,logreg_combat,alpha,1008,0.990533
+Smart-Seq2,logreg_combat,beta,308,0.982229
+Smart-Seq2,logreg_combat,delta,127,0.980695
+Smart-Seq2,logreg_combat,ductal,444,0.986607
+Smart-Seq2,logreg_combat,endothelial,21,0.976744
+Smart-Seq2,logreg_combat,epsilon,8,0.857143
+Smart-Seq2,logreg_combat,gamma,213,0.990654
+Smart-Seq2,logreg_combat,macrophage,7,0.727273
+Smart-Seq2,logreg_combat,mast,7,0.923077
+Smart-Seq2,logreg_combat,quiescent_stellate,6,0.833333
+Smart-Seq2,logreg_combat,schwann,2,1.000000
+Smart-Seq2,logreg_mnn,acinar,188,0.931818
+Smart-Seq2,logreg_mnn,activated_stellate,55,0.953271
+Smart-Seq2,logreg_mnn,alpha,1008,0.985763
+Smart-Seq2,logreg_mnn,beta,308,0.980456
+Smart-Seq2,logreg_mnn,delta,127,0.963563
+Smart-Seq2,logreg_mnn,ductal,444,0.972497
+Smart-Seq2,logreg_mnn,endothelial,21,0.976744
+Smart-Seq2,logreg_mnn,epsilon,8,0.888889
+Smart-Seq2,logreg_mnn,gamma,213,0.963680
+Smart-Seq2,logreg_mnn,macrophage,7,1.000000
+Smart-Seq2,logreg_mnn,mast,7,0.923077
+Smart-Seq2,logreg_mnn,quiescent_stellate,6,0.750000
+Smart-Seq2,logreg_mnn,schwann,2,1.000000
+Smart-Seq2,logreg_harmony,acinar,188,0.949721
+Smart-Seq2,logreg_harmony,activated_stellate,55,0.981818
+Smart-Seq2,logreg_harmony,alpha,1008,0.989578
+Smart-Seq2,logreg_harmony,beta,308,0.973856
+Smart-Seq2,logreg_harmony,delta,127,0.980545
+Smart-Seq2,logreg_harmony,ductal,444,0.977876
+Smart-Seq2,logreg_harmony,endothelial,21,1.000000
+Smart-Seq2,logreg_harmony,epsilon,8,0.875000
+Smart-Seq2,logreg_harmony,gamma,213,0.983683
+Smart-Seq2,logreg_harmony,macrophage,7,0.923077
+Smart-Seq2,logreg_harmony,mast,7,0.923077
+Smart-Seq2,logreg_harmony,quiescent_stellate,6,0.833333
+Smart-Seq2,logreg_harmony,schwann,2,1.000000
+Smart-Seq2,logreg_hvg,acinar,188,0.964187
+Smart-Seq2,logreg_hvg,activated_stellate,55,0.982143
+Smart-Seq2,logreg_hvg,alpha,1008,0.992563
+Smart-Seq2,logreg_hvg,beta,308,0.978583
+Smart-Seq2,logreg_hvg,delta,127,0.980695
+Smart-Seq2,logreg_hvg,ductal,444,0.984410
+Smart-Seq2,logreg_hvg,endothelial,21,0.976744
+Smart-Seq2,logreg_hvg,epsilon,8,1.000000
+Smart-Seq2,logreg_hvg,gamma,213,0.981395
+Smart-Seq2,logreg_hvg,macrophage,7,1.000000
+Smart-Seq2,logreg_hvg,mast,7,0.923077
+Smart-Seq2,logreg_hvg,quiescent_stellate,6,0.909091
+Smart-Seq2,logreg_hvg,schwann,2,1.000000
+Smart-Seq2,cosine_centroid,acinar,188,0.904494
+Smart-Seq2,cosine_centroid,activated_stellate,55,0.973451
+Smart-Seq2,cosine_centroid,alpha,1008,0.989588
+Smart-Seq2,cosine_centroid,beta,308,0.980392
+Smart-Seq2,cosine_centroid,delta,127,0.972112
+Smart-Seq2,cosine_centroid,ductal,444,0.967177
+Smart-Seq2,cosine_centroid,endothelial,21,0.975610
+Smart-Seq2,cosine_centroid,epsilon,8,0.933333
+Smart-Seq2,cosine_centroid,gamma,213,0.981221
+Smart-Seq2,cosine_centroid,macrophage,7,1.000000
+Smart-Seq2,cosine_centroid,mast,7,0.923077
+Smart-Seq2,cosine_centroid,quiescent_stellate,6,0.909091
+Smart-Seq2,cosine_centroid,schwann,2,1.000000
+inDrop,knn_pca,acinar,958,0.905516
+inDrop,knn_pca,activated_stellate,284,0.940754
+inDrop,knn_pca,alpha,2326,0.984282
+inDrop,knn_pca,beta,2525,0.972773
+inDrop,knn_pca,delta,601,0.932056
+inDrop,knn_pca,ductal,1077,0.899950
+inDrop,knn_pca,endothelial,252,0.960986
+inDrop,knn_pca,epsilon,18,0.000000
+inDrop,knn_pca,gamma,255,0.928425
+inDrop,knn_pca,macrophage,55,0.921569
+inDrop,knn_pca,mast,25,0.961538
+inDrop,knn_pca,quiescent_stellate,173,0.872611
+inDrop,knn_pca,schwann,13,0.424242
+inDrop,knn_ols,acinar,958,0.902263
+inDrop,knn_ols,activated_stellate,284,0.937163
+inDrop,knn_ols,alpha,2326,0.955537
+inDrop,knn_ols,beta,2525,0.978960
+inDrop,knn_ols,delta,601,0.931579
+inDrop,knn_ols,ductal,1077,0.896024
+inDrop,knn_ols,endothelial,252,0.967347
+inDrop,knn_ols,epsilon,18,0.105263
+inDrop,knn_ols,gamma,255,0.964000
+inDrop,knn_ols,macrophage,55,0.921569
+inDrop,knn_ols,mast,25,0.943396
+inDrop,knn_ols,quiescent_stellate,173,0.822742
+inDrop,knn_ols,schwann,13,0.620690
+inDrop,knn_combat,acinar,958,0.902978
+inDrop,knn_combat,activated_stellate,284,0.934545
+inDrop,knn_combat,alpha,2326,0.944818
+inDrop,knn_combat,beta,2525,0.978317
+inDrop,knn_combat,delta,601,0.939738
+inDrop,knn_combat,ductal,1077,0.897670
+inDrop,knn_combat,endothelial,252,0.914530
+inDrop,knn_combat,epsilon,18,0.285714
+inDrop,knn_combat,gamma,255,0.968127
+inDrop,knn_combat,macrophage,55,0.932039
+inDrop,knn_combat,mast,25,0.943396
+inDrop,knn_combat,quiescent_stellate,173,0.669202
+inDrop,knn_combat,schwann,13,0.800000
+inDrop,knn_mnn,acinar,958,0.903287
+inDrop,knn_mnn,activated_stellate,284,0.911864
+inDrop,knn_mnn,alpha,2326,0.991600
+inDrop,knn_mnn,beta,2525,0.986551
+inDrop,knn_mnn,delta,601,0.961345
+inDrop,knn_mnn,ductal,1077,0.902574
+inDrop,knn_mnn,endothelial,252,0.979839
+inDrop,knn_mnn,epsilon,18,0.105263
+inDrop,knn_mnn,gamma,255,0.929889
+inDrop,knn_mnn,macrophage,55,0.962264
+inDrop,knn_mnn,mast,25,0.925926
+inDrop,knn_mnn,quiescent_stellate,173,0.843137
+inDrop,knn_mnn,schwann,13,0.523810
+inDrop,knn_harmony,acinar,958,0.899618
+inDrop,knn_harmony,activated_stellate,284,0.895765
+inDrop,knn_harmony,alpha,2326,0.988870
+inDrop,knn_harmony,beta,2525,0.985375
+inDrop,knn_harmony,delta,601,0.963211
+inDrop,knn_harmony,ductal,1077,0.902278
+inDrop,knn_harmony,endothelial,252,0.990020
+inDrop,knn_harmony,epsilon,18,0.285714
+inDrop,knn_harmony,gamma,255,0.970874
+inDrop,knn_harmony,macrophage,55,0.935780
+inDrop,knn_harmony,mast,25,0.437500
+inDrop,knn_harmony,quiescent_stellate,173,0.760563
+inDrop,knn_harmony,schwann,13,0.415094
+inDrop,logreg_pca,acinar,958,0.899858
+inDrop,logreg_pca,activated_stellate,284,0.772532
+inDrop,logreg_pca,alpha,2326,0.988898
+inDrop,logreg_pca,beta,2525,0.956956
+inDrop,logreg_pca,delta,601,0.940586
+inDrop,logreg_pca,ductal,1077,0.890250
+inDrop,logreg_pca,endothelial,252,0.950000
+inDrop,logreg_pca,epsilon,18,0.333333
+inDrop,logreg_pca,gamma,255,0.958250
+inDrop,logreg_pca,macrophage,55,0.932039
+inDrop,logreg_pca,mast,25,0.943396
+inDrop,logreg_pca,quiescent_stellate,173,0.818462
+inDrop,logreg_pca,schwann,13,0.761905
+inDrop,logreg_ols,acinar,958,0.899758
+inDrop,logreg_ols,activated_stellate,284,0.831643
+inDrop,logreg_ols,alpha,2326,0.965862
+inDrop,logreg_ols,beta,2525,0.980727
+inDrop,logreg_ols,delta,601,0.938742
+inDrop,logreg_ols,ductal,1077,0.883448
+inDrop,logreg_ols,endothelial,252,0.836782
+inDrop,logreg_ols,epsilon,18,0.434783
+inDrop,logreg_ols,gamma,255,0.930041
+inDrop,logreg_ols,macrophage,55,0.942308
+inDrop,logreg_ols,mast,25,0.847458
+inDrop,logreg_ols,quiescent_stellate,173,0.868571
+inDrop,logreg_ols,schwann,13,0.818182
+inDrop,logreg_combat,acinar,958,0.892143
+inDrop,logreg_combat,activated_stellate,284,0.903226
+inDrop,logreg_combat,alpha,2326,0.961292
+inDrop,logreg_combat,beta,2525,0.977564
+inDrop,logreg_combat,delta,601,0.966777
+inDrop,logreg_combat,ductal,1077,0.881154
+inDrop,logreg_combat,endothelial,252,0.839450
+inDrop,logreg_combat,epsilon,18,0.714286
+inDrop,logreg_combat,gamma,255,0.970297
+inDrop,logreg_combat,macrophage,55,0.962264
+inDrop,logreg_combat,mast,25,0.892857
+inDrop,logreg_combat,quiescent_stellate,173,0.848315
+inDrop,logreg_combat,schwann,13,0.869565
+inDrop,logreg_mnn,acinar,958,0.902392
+inDrop,logreg_mnn,activated_stellate,284,0.948490
+inDrop,logreg_mnn,alpha,2326,0.989039
+inDrop,logreg_mnn,beta,2525,0.985227
+inDrop,logreg_mnn,delta,601,0.955649
+inDrop,logreg_mnn,ductal,1077,0.895507
+inDrop,logreg_mnn,endothelial,252,0.952183
+inDrop,logreg_mnn,epsilon,18,0.363636
+inDrop,logreg_mnn,gamma,255,0.941399
+inDrop,logreg_mnn,macrophage,55,0.971963
+inDrop,logreg_mnn,mast,25,0.980392
+inDrop,logreg_mnn,quiescent_stellate,173,0.908571
+inDrop,logreg_mnn,schwann,13,0.960000
+inDrop,logreg_harmony,acinar,958,0.901057
+inDrop,logreg_harmony,activated_stellate,284,0.933798
+inDrop,logreg_harmony,alpha,2326,0.990810
+inDrop,logreg_harmony,beta,2525,0.985982
+inDrop,logreg_harmony,delta,601,0.959403
+inDrop,logreg_harmony,ductal,1077,0.887544
+inDrop,logreg_harmony,endothelial,252,0.973523
+inDrop,logreg_harmony,epsilon,18,0.272727
+inDrop,logreg_harmony,gamma,255,0.972763
+inDrop,logreg_harmony,macrophage,55,0.891089
+inDrop,logreg_harmony,mast,25,0.863636
+inDrop,logreg_harmony,quiescent_stellate,173,0.879765
+inDrop,logreg_harmony,schwann,13,0.666667
+inDrop,logreg_hvg,acinar,958,0.902613
+inDrop,logreg_hvg,activated_stellate,284,0.960714
+inDrop,logreg_hvg,alpha,2326,0.989224
+inDrop,logreg_hvg,beta,2525,0.982160
+inDrop,logreg_hvg,delta,601,0.962712
+inDrop,logreg_hvg,ductal,1077,0.902080
+inDrop,logreg_hvg,endothelial,252,0.985915
+inDrop,logreg_hvg,epsilon,18,0.888889
+inDrop,logreg_hvg,gamma,255,0.965932
+inDrop,logreg_hvg,macrophage,55,0.953271
+inDrop,logreg_hvg,mast,25,0.884615
+inDrop,logreg_hvg,quiescent_stellate,173,0.931429
+inDrop,logreg_hvg,schwann,13,1.000000
+inDrop,cosine_centroid,acinar,958,0.899481
+inDrop,cosine_centroid,activated_stellate,284,0.966132
+inDrop,cosine_centroid,alpha,2326,0.992880
+inDrop,cosine_centroid,beta,2525,0.987070
+inDrop,cosine_centroid,delta,601,0.970199
+inDrop,cosine_centroid,ductal,1077,0.911111
+inDrop,cosine_centroid,endothelial,252,0.989980
+inDrop,cosine_centroid,epsilon,18,0.914286
+inDrop,cosine_centroid,gamma,255,0.980620
+inDrop,cosine_centroid,macrophage,55,1.000000
+inDrop,cosine_centroid,mast,25,0.961538
+inDrop,cosine_centroid,quiescent_stellate,173,0.943820
+inDrop,cosine_centroid,schwann,13,1.000000

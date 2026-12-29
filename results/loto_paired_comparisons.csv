@@ -1,0 +1,7 @@
+method_a,label_a,method_b,label_b,mean_delta_macro_f1,sd_delta_macro_f1,min_delta_macro_f1,max_delta_macro_f1,wins_a,wins_b,n_folds,wilcoxon_p
+logreg_hvg,L2 LogReg (HVGs),knn_harmony,kNN on Harmony,0.077223,0.134454,-0.081737,0.305410,4,2,6,0.312500
+logreg_hvg,L2 LogReg (HVGs),logreg_harmony,L2 LogReg on Harmony,0.054715,0.109786,-0.069665,0.253077,5,1,6,0.218750
+logreg_harmony,L2 LogReg on Harmony,knn_harmony,kNN on Harmony,0.022508,0.032531,-0.012072,0.057546,3,3,6,0.437500
+logreg_pca,L2 LogReg on PCA,knn_pca,kNN on PCA,-0.084412,0.166495,-0.379670,0.063836,2,4,6,0.437500
+knn_harmony,kNN on Harmony,knn_pca,kNN on PCA,-0.057901,0.158520,-0.374712,0.061571,3,3,6,0.687500
+logreg_harmony,L2 LogReg on Harmony,logreg_pca,L2 LogReg on PCA,0.049018,0.068714,-0.009800,0.172727,5,1,6,0.156250

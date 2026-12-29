@@ -1,0 +1,10 @@
+batch,platform,n_cells,n_celltypes_present,median_library_size,median_genes_detected
+celseq,CEL-Seq,1004,13,7825.4814453125,3041.5
+celseq2,CEL-Seq2,2285,13,17575.16796875,4921.0
+fluidigmc1,Fluidigm C1,638,13,1274875.75,7054.5
+inDrop1,inDrop,1937,14,5275.0,1852.0
+inDrop2,inDrop,1724,14,4810.0,1866.5
+inDrop3,inDrop,3605,14,4645.0,1701.0
+inDrop4,inDrop,1303,14,5956.0,2076.0
+smarter,SMARTer,1492,4,435422.3125,4378.5
+smartseq2,Smart-Seq2,2394,13,288399.5,6070.5
