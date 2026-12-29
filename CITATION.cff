@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Cross-platform single-cell RNA-seq batch integration, label transfer, and unseen cell-type over-correction benchmark"
+type: software
+authors:
+  - family-names: Sarkar
+    given-names: Ishitta
+    orcid: "https://orcid.org/0009-0008-1028-6010"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"
+references:
+  - type: article
+    title: "Benchmarking atlas-level data integration in single-cell genomics"
+    authors:
+      - family-names: Luecken
+        given-names: Malte D.
+    journal: "Nature Methods"
+    year: 2022
+    doi: "10.1038/s41592-021-01336-8"
